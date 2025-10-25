@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background-color: purple;
+        color: white;
+text-align: center;
+margin: 0;
+padding: 70px;
+animation: bg 5s infinite alternate;}
+
+@keyframes bg{
+    0%{background-color: purple;}
+    50%{background-color: blueviolet;}
+    100%{background-color: darkslateblue ;}
+}
+
+h1{font-size: 25px;
+margin-bottom: 20px;
+color: yellow;
+text-shadow: 2px 2px 15px white;
+letter-spacing: 2px;}
+
+h2{font-size: 25px;
+margin-bottom: 100px;
+color: yellow;
+text-shadow: 2px 2px 15px white;
+letter-spacing: 2px;}
+
+
+.card-container{display: flex;
+justify-content: center;
+gap:50px;
+    flex-wrap: wrap;}
+
+.card{background-color:purple;
+    width: 200px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0px 5px 10px yellow;
+    animation: cg 5s infinite alternate;
+    transition: 0.3s ease}
+    @keyframes cg{
+        0%{background-color:purple ;}
+        50%{background-color: blueviolet;}
+        100%{background-color:darkslateblue ;}
+        
+    }
+
+.card:hover{transform:scale(1.05); z-index: 10;}
+
+
+.card img{width: 80px;
+height: 80px;
+border-radius: 50%;
+background-color: white;
+margin-bottom: 10px;
+animation: move 3s ease-in-out infinite;}
+
+@keyframes move{
+ 0%{transform: translateY(0px);}
+ 50%{transform: translateY(-10px);}
+ 100%{transform: translateY(0px);}   
+}
+
+.card h3{font-size: 16px;
+margin-bottom: 5px;}
+
+.card p{font-size: 13px;
+    color: white;
+margin-bottom: 10px;}
+
+.btn{background-color: orangered;
+color:white;
+text-decoration: none;
+padding: 6px 12px;
+border-radius: 20px;
+font-size: 13px;
+font-family: monospace;
+display: inline-block;
+width: 100px;
+box-shadow: 0 0 10px 0 white;
+text-shadow: 2px 2px 10px white;
+animation: shadow 3s ease-in-out infinite;}
+
+@keyframes shadow{
+    0%{box-shadow: 0 0 8px 0 white;}
+    50%{box-shadow: 0 0 30px 0 white; transform: scale(1.05s);}
+    100%{box-shadow: 0 0 8px  0 white; transform: scale(1);}
+}
+
+.btn:hover{background-color: yellow; color: black;}
+
+
+    </style>
+
+</head>
+<body>
+
+<h1>Those Who Submit Assignment Before Solution</h1>
+<h2>Great Work Keep IT UP</h2>
+
+
+<div class="card-container"> 
+    <div class="card">
+<img src="smit.png" alt="">
+
+<h3>Mujtaba Khan</h3>
+<p> <i>First Position </i></p>
+<a href="#" class="btn"> View Profile</a> </div>
+
+
+ <div class="card">
+<img src="smit.png" alt="">
+
+<h3>Rehan Mugal</h3>
+<p> <i>Second Position</i></p>
+<a href="#" class="btn"> View Profile</a> </div>
+
+
+ <div class="card">
+<img src="smit.png" alt="">
+
+<h3>Sherullah</h3>
+<p> <i>Third Position</i></p>
+<a href="#" class="btn"> View Profile</a> </div>
+
+</div>
+
+</body>
+</html>
